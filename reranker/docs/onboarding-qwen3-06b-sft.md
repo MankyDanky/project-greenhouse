@@ -74,6 +74,6 @@ Both models were trained for 1,928 updates on RLHN-250K. These are nDCG@10 score
 | FiQA | 0.4314 | 0.4272 | −0.0042 |
 | BEIR mean | 0.5327 | 0.5293 | −0.0034 |
 
-Both means are unweighted. Gaggle leads on all five DL sets and five of seven BEIR sets. The DL mean gap is larger than the paper's four-run spread of 0.0031, although those runs used the 3.3B Gaggle backbone. COVID and TREC-News candidate text differs from the paper's digests; candidate IDs, order, and qrels match, and both 0.6B models were scored on the same inputs.
+Both means are unweighted. Gaggle leads on all five DL sets and five of seven BEIR sets at the shared 5×10⁻⁵ peak learning rate. [Section 7.1 of the paper](https://arxiv.org/pdf/2610.11922) found that rate too high for Gemma and MiniCPM; a lower-rate Qwen run is needed before attributing this gap to the backbone. COVID and TREC-News candidate text differs from the paper's digests; candidate IDs, order, and qrels match, and both 0.6B models were scored on the same inputs.
 
 + Results reproduced by [@MankyDanky](https://github.com/MankyDanky) on 2026-11-28 using a Modal H200.

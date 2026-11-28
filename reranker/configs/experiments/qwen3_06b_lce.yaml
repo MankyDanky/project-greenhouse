@@ -1,4 +1,5 @@
-# Qwen3-0.6B-Base on the released Gaggle 0.6B reranker's RLHN-250K SFT recipe.
+# Qwen3-0.6B-Base on the Gaggle 0.6B RLHN-250K SFT recipe at its original 5e-5 peak LR.
+# Fixed-recipe control; the paper's Section 7.1 reports LR sensitivity across backbones.
 # Engine: multi. Train: bash launch/train.sh configs/experiments/qwen3_06b_lce.yaml 1
 # Control: configs/experiments/gaggle06b_lce.yaml, 1,928 steps, plan SHA256 below.
 # The pretrained checkpoint, its native tokenizer, and the model adapter are the backbone-dependent changes.
